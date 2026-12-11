@@ -4,49 +4,6 @@ const header = document.querySelector("header");
 const form = document.querySelector("#contact-form");
 const formStatus = document.querySelector("#form-status");
 const year = document.getElementById("year");
-const themeToggle = document.querySelector("#theme-toggle");
-
-
-// Dark / Light Mode
-
-if (themeToggle) {
-    const themeIcon = themeToggle.querySelector("i");
-
-    function updateTheme(isDark) {
-        document.body.classList.toggle("dark-mode", isDark);
-
-        if (themeIcon) {
-            themeIcon.classList.remove("bx-sun", "bx-moon");
-            themeIcon.classList.add(isDark ? "bx-sun" : "bx-moon");
-        }
-
-        themeToggle.setAttribute(
-            "aria-label",
-            isDark ? "Switch to light mode" : "Switch to dark mode"
-        );
-
-        try {
-            localStorage.setItem("theme", isDark ? "dark" : "light");
-        } catch (error) {
-            // localStorage unavailable (private mode): ignore
-        }
-    }
-
-    // Default theme: dark mode, unless the visitor previously chose light
-    let savedTheme = null;
-    try {
-        savedTheme = localStorage.getItem("theme");
-    } catch (error) {
-        savedTheme = null;
-    }
-
-    updateTheme(savedTheme !== "light");
-
-    themeToggle.addEventListener("click", () => {
-        const isDark = !document.body.classList.contains("dark-mode");
-        updateTheme(isDark);
-    });
-}
 
 
 // Mobile Menu
@@ -129,13 +86,13 @@ if (form && formStatus) {
 
         // Anti-bot: too fast = probably a bot
         if (Date.now() - pageLoadTime < 5000) {
-            showStatus("Please wait a few seconds before sending.", "error");
+            showStatus(t("form.wait"), "error");
             return;
         }
 
         const button = form.querySelector(".send-btn");
         button.disabled = true;
-        button.textContent = "Sending...";
+        button.textContent = t("form.sending");
         showStatus("", "");
 
         try {
@@ -147,16 +104,16 @@ if (form && formStatus) {
             const data = await response.json();
 
             if (response.ok && data.success) {
-                showStatus("Thank you! Your message has been sent.", "success");
+                showStatus(t("form.success"), "success");
                 form.reset();
             } else {
                 throw new Error(data.message || "Request failed");
             }
         } catch (error) {
-            showStatus("Something went wrong. Please try again or email me directly.", "error");
+            showStatus(t("form.error"), "error");
         } finally {
             button.disabled = false;
-            button.textContent = "Send";
+            button.textContent = t("contact.send");
         }
     });
 }

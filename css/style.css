@@ -225,10 +225,11 @@ header.shadow {
     max-width: 520px;
     aspect-ratio: 1 / 1;
     object-fit: cover;
+    object-position: center 25%;   /* garde le visage bien cadré */
     border-radius: var(--radius-lg);
     box-shadow: 0 20px 45px rgba(var(--accent-rgb), 0.25);
+    filter: grayscale(100%) contrast(1.05);
 }
-
 /* PRIMARY BUTTON */
 
 .btn {

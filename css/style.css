@@ -18,13 +18,13 @@
     /* Accent */
     --main-color: #8B5CF6;
     --accent-hover: #7C3AED;
-    --accent-text: #A78BFA;       /* violet clair, lisible sur le vert */
+    --accent-text: #A78BFA;
     --accent-rgb: 139, 92, 246;
 
     /* Fonds */
     --body-bg: #1F3D2B;
-    --light-bg: #183223;          /* sections alternées (plus sombre) */
-    --card-bg: #274A35;           /* cartes */
+    --light-bg: #183223;
+    --card-bg: #274A35;
     --footer-bg: #142A1D;
 
     /* Texte */
@@ -165,6 +165,41 @@ header.shadow {
     color: var(--text-color);
 }
 
+/* LANGUAGE SWITCHER */
+
+.lang-switcher {
+    display: flex;
+    gap: 4px;
+    flex-shrink: 0;
+    padding: 4px;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 999px;
+    position: relative;
+    z-index: 1004;
+}
+
+.lang-switcher button {
+    border: none;
+    background: transparent;
+    color: var(--text-color);
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background 0.25s ease, color 0.25s ease;
+}
+
+.lang-switcher button:hover {
+    background: rgba(var(--accent-rgb), 0.25);
+}
+
+.lang-switcher button[aria-pressed="true"] {
+    background: var(--main-color);
+    color: #ffffff;
+}
+
 /* HOME */
 
 .home {
@@ -179,7 +214,6 @@ header.shadow {
 
     padding-top: 110px;
 
-    /* halo violet */
     background: radial-gradient(circle at 75% 40%, rgba(var(--accent-rgb), 0.22), transparent 55%);
 }
 
@@ -225,11 +259,12 @@ header.shadow {
     max-width: 520px;
     aspect-ratio: 1 / 1;
     object-fit: cover;
-    object-position: center 25%;   /* garde le visage bien cadré */
+    object-position: center 25%;
     border-radius: var(--radius-lg);
     box-shadow: 0 20px 45px rgba(var(--accent-rgb), 0.25);
     filter: grayscale(100%) contrast(1.05);
 }
+
 /* PRIMARY BUTTON */
 
 .btn {
@@ -536,7 +571,6 @@ header.shadow {
     margin: 2rem auto 0;
 }
 
-/* Card: text on the left, image on the right */
 .portfolio-box {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr);
@@ -556,7 +590,6 @@ header.shadow {
     border-color: rgba(var(--accent-rgb), 0.55);
 }
 
-/* Image (right side, even though it comes first in the HTML) */
 .portfolio-box > img {
     grid-column: 2;
     grid-row: 1;
@@ -575,18 +608,16 @@ header.shadow {
     transform: scale(1.03);
 }
 
-/* Image shown in full (no cropping): used for DeepSeek Clone */
 .portfolio-box > img.img-contain {
     object-fit: contain;
     object-position: center;
-    background: #27272a; /* same dark grey as the screenshot */
+    background: #27272a;
 }
 
 .portfolio-box:hover > img.img-contain {
     transform: none;
 }
 
-/* Alternate cards: image on the left, text on the right */
 .portfolio-box:nth-child(even) {
     grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
 }
@@ -599,7 +630,6 @@ header.shadow {
     grid-column: 2;
 }
 
-/* Content (left side) */
 .portfolio-content {
     grid-column: 1;
     grid-row: 1;
@@ -627,7 +657,6 @@ header.shadow {
     color: var(--light-text);
 }
 
-/* Tech tags */
 .tech-tags {
     display: flex;
     flex-wrap: wrap;
@@ -645,7 +674,6 @@ header.shadow {
     border-radius: 8px;
 }
 
-/* Buttons */
 .portfolio-links {
     display: flex;
     flex-wrap: wrap;
@@ -758,7 +786,6 @@ textarea {
     min-height: 160px;
 }
 
-/* Honeypot (hidden from real users) */
 .hidden-field {
     position: absolute;
     left: -9999px;
@@ -935,11 +962,19 @@ form .send-btn {
         font-size: 1.05rem;
     }
 
+    .lang-switcher {
+        margin-left: auto;
+    }
+
+    .lang-switcher button {
+        padding: 5px 9px;
+        font-size: 0.75rem;
+    }
+
     #menu-icon {
         display: block;
         position: relative;
         z-index: 1003;
-        margin-left: auto;
     }
 
     /* MOBILE NAVIGATION */
@@ -1062,7 +1097,7 @@ form .send-btn {
         border-radius: 16px;
     }
 
-    /* PORTFOLIO: image on top, text below (all cards) */
+    /* PORTFOLIO */
 
     .portfolio-container {
         gap: 1.75rem;
@@ -1081,7 +1116,6 @@ form .send-btn {
         height: 220px;
     }
 
-    /* DeepSeek image: natural height, fully visible */
     .portfolio-box > img.img-contain,
     .portfolio-box:nth-child(even) > img.img-contain {
         height: auto;

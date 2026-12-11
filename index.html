@@ -4,13 +4,13 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#1F3D2B">
     <meta name="description" content="Jelena, full-stack developer in France. Website redesigns, web apps and APIs with React, Node.js and MongoDB.">
     <meta property="og:title" content="Jelena - Full-Stack Developer Portfolio">
     <meta property="og:description" content="Full-stack developer in France: website redesigns, web apps and APIs with React, Node.js and MongoDB.">
     <meta property="og:image" content="https://jelena-portfolio.vercel.app/images/logo.png">
     <meta property="og:url" content="https://jelena-portfolio.vercel.app/">
     <meta property="og:type" content="website">
-    <meta name="theme-color" content="#1F3D2B">
     <meta name="author" content="Jelena">
 
     <title>Jelena | Full-Stack Developer • MERN Stack</title>
@@ -36,13 +36,19 @@
         <a href="#" class="logo">Jelena</a>
 
         <ul class="navbar">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#techstack">Tech Stack</a></li>
-            <li><a href="#services">What I Do</a></li>
-            <li><a href="#portfolio">Portfolio</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a href="#home" data-i18n="nav.home">Home</a></li>
+            <li><a href="#about" data-i18n="nav.about">About</a></li>
+            <li><a href="#techstack" data-i18n="nav.tech">Tech Stack</a></li>
+            <li><a href="#services" data-i18n="nav.services">What I Do</a></li>
+            <li><a href="#portfolio" data-i18n="nav.portfolio">Portfolio</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
         </ul>
+
+        <div class="lang-switcher" role="group" data-i18n-aria="lang.label" aria-label="Language">
+            <button type="button" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+            <button type="button" data-lang="es" aria-pressed="false">ES</button>
+        </div>
 
         <div class="bx bx-menu" id="menu-icon"></div>
     </header>
@@ -50,33 +56,29 @@
     <!-- Home -->
     <section class="home" id="home">
         <div class="home-text">
-            <span>Hello,</span>
-            <h1>I am Jelena</h1>
-            <h2>Full-Stack Developer • MERN Stack</h2>
-            <p>I design and build websites and web apps, from the database to the interface. Need a new site, a redesign or a feature added to an existing project? I take care of it end to end.</p>
-            <a href="#contact" class="btn">Let's work together</a>
+            <span data-i18n="hero.hello">Hello,</span>
+            <h1 data-i18n="hero.title">I am Jelena</h1>
+            <h2 data-i18n="hero.role">Full-Stack Developer • MERN Stack</h2>
+            <p data-i18n="hero.text">I design and build websites and web apps, from the database to the interface. Need a new site, a redesign or a feature added to an existing project? I take care of it end to end.</p>
+            <a href="#contact" class="btn" data-i18n="hero.cta">Let's work together</a>
         </div>
         <div class="home-img">
-            <img src="images/profilpic.jpg" alt="Portrait of Jelena, Full-Stack Developer" />
+            <img src="images/profilpicture.png" data-i18n-alt="hero.alt" alt="Portrait of Jelena, Full-Stack Developer" />
         </div>
     </section>
 
     <!-- About -->
     <section class="about" id="about">
         <div class="about-title">
-            <h1><span>About</span></h1>
+            <h1><span data-i18n="about.title">About</span></h1>
             <div class="about-img">
-                <img src="images/image-2.png" alt="Jelena, Full-Stack Developer" loading="lazy" />
+                <img src="images/image-2.png" data-i18n-alt="about.alt" alt="Jelena, Full-Stack Developer" loading="lazy" />
             </div>
         </div>
         <div class="about-text">
-            <p>
-                I'm a full-stack developer based in France. I enjoy projects where every layer has to work together: a clear interface, a reliable API and a database that holds it all up.
-            </p>
-            <p>
-                I work in French or English, with freelance clients and in teams, and I'm open to full-time roles. Tell me about your project and I'll suggest the simplest way to build it.
-            </p>
-            <a href="#contact" class="btn">Start a project</a>
+            <p data-i18n="about.p1">I'm a full-stack developer based in France. I enjoy projects where every layer has to work together: a clear interface, a reliable API and a database that holds it all up.</p>
+            <p data-i18n="about.p2">I work in French or English, with freelance clients and in teams, and I'm open to full-time roles. Tell me about your project and I'll suggest the simplest way to build it.</p>
+            <a href="#contact" class="btn" data-i18n="about.cta">Start a project</a>
             <div class="social">
                 <a href="https://github.com/Yelle-stack" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                     <i class="bx bxl-github"></i>
@@ -89,7 +91,7 @@
     <section class="techstack" id="techstack">
 
         <div class="heading">
-            <h1><span>Tech Stack</span></h1>
+            <h1><span data-i18n="tech.title">Tech Stack</span></h1>
         </div>
 
         <!-- Frontend -->
@@ -154,7 +156,7 @@
 
         <!-- Tools -->
         <div class="stack-category">
-            <h2>Tools</h2>
+            <h2 data-i18n="tech.tools">Tools</h2>
         </div>
 
         <div class="tech-container">
@@ -182,45 +184,33 @@
     <section class="services" id="services">
 
         <div class="heading">
-            <h1><span>What I Do</span></h1>
+            <h1><span data-i18n="services.title">What I Do</span></h1>
         </div>
 
         <div class="services-container">
 
             <div class="box">
                 <i class="bx bx-palette"></i>
-                <h2>Website Redesign</h2>
-                <p>
-                    Give an outdated site a modern, responsive look, with clearer
-                    navigation and better display on mobile.
-                </p>
+                <h2 data-i18n="services.1.title">Website Redesign</h2>
+                <p data-i18n="services.1.text">Give an outdated site a modern, responsive look, with clearer navigation and better display on mobile.</p>
             </div>
 
             <div class="box">
                 <i class="bx bx-layer"></i>
-                <h2>New Websites &amp; Web Apps</h2>
-                <p>
-                    From first sketch to live site: React or Next.js front end,
-                    Node.js and Express API, MongoDB database.
-                </p>
+                <h2 data-i18n="services.2.title">New Websites &amp; Web Apps</h2>
+                <p data-i18n="services.2.text">From first sketch to live site: React or Next.js front end, Node.js and Express API, MongoDB database.</p>
             </div>
 
             <div class="box">
                 <i class="bx bx-plug"></i>
-                <h2>Features &amp; Integrations</h2>
-                <p>
-                    User accounts, contact and booking forms, search and filters,
-                    added to an existing site or built from scratch.
-                </p>
+                <h2 data-i18n="services.3.title">Features &amp; Integrations</h2>
+                <p data-i18n="services.3.text">User accounts, contact and booking forms, search and filters, added to an existing site or built from scratch.</p>
             </div>
 
             <div class="box">
                 <i class="bx bx-wrench"></i>
-                <h2>Fixes &amp; Improvements</h2>
-                <p>
-                    Display bugs, broken forms, slow pages: I find the cause,
-                    fix it and deploy the update.
-                </p>
+                <h2 data-i18n="services.4.title">Fixes &amp; Improvements</h2>
+                <p data-i18n="services.4.text">Display bugs, broken forms, slow pages: I find the cause, fix it and deploy the update.</p>
             </div>
 
         </div>
@@ -231,7 +221,7 @@
     <section class="portfolio" id="portfolio">
 
         <div class="heading">
-            <h1><span>Portfolio</span></h1>
+            <h1><span data-i18n="portfolio.title">Portfolio</span></h1>
         </div>
 
         <div class="portfolio-container">
@@ -241,10 +231,7 @@
                 <img src="images/tableup.png" alt="Preview of the TableUp restaurant application" loading="lazy">
                 <div class="portfolio-content">
                     <h2>TableUp</h2>
-                    <p>
-                        Restaurant booking app with a React front end and an
-                        Express REST API backed by MongoDB.
-                    </p>
+                    <p data-i18n="portfolio.tableup">Restaurant booking app with a React front end and an Express REST API backed by MongoDB.</p>
                     <ul class="tech-tags">
                         <li>React</li>
                         <li>Node.js</li>
@@ -260,15 +247,12 @@
                 </div>
             </div>
 
-            <!-- DeepSeek Clone (image affichée en entier avec img-contain) -->
+            <!-- DeepSeek Clone -->
             <div class="portfolio-box">
                 <img src="images/deepseek.png" alt="Preview of the DeepSeek Clone chat application" class="img-contain" loading="lazy">
                 <div class="portfolio-content">
                     <h2>DeepSeek Clone</h2>
-                    <p>
-                        AI chat app with Clerk sign-in, conversations saved in
-                        MongoDB and answers generated through the DeepSeek API.
-                    </p>
+                    <p data-i18n="portfolio.deepseek">AI chat app with Clerk sign-in, conversations saved in MongoDB and answers generated through the DeepSeek API.</p>
                     <ul class="tech-tags">
                         <li>Next.js</li>
                         <li>React</li>
@@ -289,9 +273,7 @@
                 <img src="images/portfolio6.png" alt="Preview of the BankApp fintech landing page" loading="lazy">
                 <div class="portfolio-content">
                     <h2>BankApp</h2>
-                    <p>
-                        Modern, responsive fintech landing page built with React, Vite and Tailwind CSS.
-                    </p>
+                    <p data-i18n="portfolio.bankapp">Modern, responsive fintech landing page built with React, Vite and Tailwind CSS.</p>
                     <ul class="tech-tags">
                         <li>React</li>
                         <li>Vite</li>
@@ -299,7 +281,7 @@
                     </ul>
                     <div class="portfolio-links">
                         <a class="btn-project" href="https://yelle-stack.github.io/bankApp/" target="_blank" rel="noopener noreferrer">
-                            Live Demo <i class="bx bx-link-external"></i>
+                            <span data-i18n="portfolio.demo">Live Demo</span> <i class="bx bx-link-external"></i>
                         </a>
                         <a class="btn-project secondary" href="https://github.com/Yelle-stack/bankApp" target="_blank" rel="noopener noreferrer">
                             <i class="bx bxl-github"></i> GitHub
@@ -313,10 +295,7 @@
                 <img src="images/portfolio4.png" alt="Preview of the Learning Management System" loading="lazy">
                 <div class="portfolio-content">
                     <h2>Learning Management System</h2>
-                    <p>
-                        Learning platform with Clerk authentication and a clearly
-                        organized course experience.
-                    </p>
+                    <p data-i18n="portfolio.lms">Learning platform with Clerk authentication and a clearly organized course experience.</p>
                     <ul class="tech-tags">
                         <li>React</li>
                         <li>Vite</li>
@@ -325,7 +304,7 @@
                     </ul>
                     <div class="portfolio-links">
                         <a class="btn-project" href="https://lms-sooty-two-58.vercel.app/" target="_blank" rel="noopener noreferrer">
-                            Live Demo <i class="bx bx-link-external"></i>
+                            <span data-i18n="portfolio.demo">Live Demo</span> <i class="bx bx-link-external"></i>
                         </a>
                         <a class="btn-project secondary" href="https://github.com/Yelle-stack/lms-client" target="_blank" rel="noopener noreferrer">
                             <i class="bx bxl-github"></i> GitHub
@@ -339,10 +318,7 @@
                 <img src="images/portfolio5.png" alt="Preview of the Umami restaurant application" loading="lazy">
                 <div class="portfolio-content">
                     <h2>Umami Restaurant</h2>
-                    <p>
-                        Restaurant front end made of reusable React components,
-                        with the Context API handling app state.
-                    </p>
+                    <p data-i18n="portfolio.umami">Restaurant front end made of reusable React components, with the Context API handling app state.</p>
                     <ul class="tech-tags">
                         <li>React</li>
                         <li>JavaScript</li>
@@ -351,7 +327,7 @@
                     </ul>
                     <div class="portfolio-links">
                         <a class="btn-project" href="https://frontend-six-jade-8t3g35n642.vercel.app/" target="_blank" rel="noopener noreferrer">
-                            Live Demo <i class="bx bx-link-external"></i>
+                            <span data-i18n="portfolio.demo">Live Demo</span> <i class="bx bx-link-external"></i>
                         </a>
                         <a class="btn-project secondary" href="https://github.com/Yelle-stack/-UMAMI-HOUSE-Frontend" target="_blank" rel="noopener noreferrer">
                             <i class="bx bxl-github"></i> GitHub
@@ -365,9 +341,7 @@
                 <img src="images/portfolio.png" alt="Preview of the Hotel Booking application" loading="lazy">
                 <div class="portfolio-content">
                     <h2>Hotel Booking</h2>
-                    <p>
-                        Hotel booking interface with user sign-in through Clerk.
-                    </p>
+                    <p data-i18n="portfolio.hotel">Hotel booking interface with user sign-in through Clerk.</p>
                     <ul class="tech-tags">
                         <li>React</li>
                         <li>Tailwind CSS</li>
@@ -375,7 +349,7 @@
                     </ul>
                     <div class="portfolio-links">
                         <a class="btn-project" href="https://hotel-booking-jet-seven.vercel.app/" target="_blank" rel="noopener noreferrer">
-                            Live Demo <i class="bx bx-link-external"></i>
+                            <span data-i18n="portfolio.demo">Live Demo</span> <i class="bx bx-link-external"></i>
                         </a>
                         <a class="btn-project secondary" href="https://github.com/Yelle-stack/HotelBookingFrontEnd" target="_blank" rel="noopener noreferrer">
                             <i class="bx bxl-github"></i> GitHub
@@ -392,10 +366,10 @@
     <section class="contact" id="contact">
 
         <div class="heading">
-            <h1><span>Contact</span></h1>
+            <h1><span data-i18n="contact.title">Contact</span></h1>
         </div>
 
-        <p class="contact-intro">Have a project, a site to fix or a question? Send me a message and I'll get back to you.</p>
+        <p class="contact-intro" data-i18n="contact.intro">Have a project, a site to fix or a question? Send me a message and I'll get back to you.</p>
 
         <div class="contact-form">
 
@@ -407,16 +381,16 @@
                 <!-- Honeypot anti-spam -->
                 <input type="checkbox" name="botcheck" class="hidden-field" tabindex="-1" autocomplete="off" />
 
-                <label for="name">Name</label>
-                <input id="name" type="text" name="name" placeholder="Name" required />
+                <label for="name" data-i18n="contact.name">Name</label>
+                <input id="name" type="text" name="name" data-i18n-placeholder="contact.name" placeholder="Name" required />
 
-                <label for="email">Email</label>
-                <input id="email" type="email" name="email" placeholder="Email" required />
+                <label for="email" data-i18n="contact.email">Email</label>
+                <input id="email" type="email" name="email" data-i18n-placeholder="contact.email" placeholder="Email" required />
 
-                <label for="message">Message</label>
-                <textarea id="message" name="message" rows="6" placeholder="Message..." required></textarea>
+                <label for="message" data-i18n="contact.message">Message</label>
+                <textarea id="message" name="message" rows="6" data-i18n-placeholder="contact.messagePh" placeholder="Message..." required></textarea>
 
-                <button type="submit" class="send-btn">Send</button>
+                <button type="submit" class="send-btn" data-i18n="contact.send">Send</button>
 
                 <p id="form-status" role="status" aria-live="polite"></p>
 
@@ -431,23 +405,21 @@
 
             <div class="footer-box">
                 <h3>Jelena</h3>
-                <p>
-                    Full-Stack Developer (MERN). Websites and web apps, from design to deployment.
-                </p>
+                <p data-i18n="footer.desc">Full-Stack Developer (MERN). Websites and web apps, from design to deployment.</p>
             </div>
 
             <div class="footer-box">
-                <h3>Navigation</h3>
-                <a href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#techstack">Tech Stack</a>
-                <a href="#services">What I Do</a>
-                <a href="#portfolio">Portfolio</a>
-                <a href="#contact">Contact</a>
+                <h3 data-i18n="footer.nav">Navigation</h3>
+                <a href="#home" data-i18n="nav.home">Home</a>
+                <a href="#about" data-i18n="nav.about">About</a>
+                <a href="#techstack" data-i18n="nav.tech">Tech Stack</a>
+                <a href="#services" data-i18n="nav.services">What I Do</a>
+                <a href="#portfolio" data-i18n="nav.portfolio">Portfolio</a>
+                <a href="#contact" data-i18n="nav.contact">Contact</a>
             </div>
 
             <div class="footer-box">
-                <h3>Contact</h3>
+                <h3 data-i18n="nav.contact">Contact</h3>
 
                 <a href="https://github.com/Yelle-stack" target="_blank" rel="noopener noreferrer">
                     <i class="bx bxl-github"></i> GitHub
@@ -463,15 +435,14 @@
 
         <div class="footer-bottom">
             © <span id="year"></span>
-            Jelena — All rights reserved.
+            Jelena — <span data-i18n="footer.rights">All rights reserved.</span>
         </div>
 
     </footer>
 
-    <!-- Scroll Reveal -->
+    <!-- Scripts (l'ordre est important : i18n.js avant script.js) -->
     <script src="https://unpkg.com/scrollreveal@4.0.9/dist/scrollreveal.min.js" defer></script>
-
-    <!-- Custom JS -->
-    <script src="js/main.js" defer></script>
+    <script src="js/i18n.js" defer></script>
+    <script src="js/script.js" defer></script>
 </body>
 </html>

@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#1F3D2B">
+    <meta name="theme-color" content="#0A0B1F">
     <meta name="description" content="Jelena, full-stack developer in France. Website redesigns, web apps and APIs with React, Node.js and MongoDB.">
     <meta property="og:title" content="Jelena - Full-Stack Developer Portfolio">
     <meta property="og:description" content="Full-stack developer in France: website redesigns, web apps and APIs with React, Node.js and MongoDB.">
@@ -33,7 +33,7 @@
 <body>
     <!-- Header -->
     <header>
-        <a href="#" class="logo">Jelena</a>
+        <a href="#" class="logo"><span>J</span>elena</a>
 
         <ul class="navbar">
             <li><a href="#home" data-i18n="nav.home">Home</a></li>
@@ -56,14 +56,20 @@
     <!-- Home -->
     <section class="home" id="home">
         <div class="home-text">
-            <span data-i18n="hero.hello">Hello,</span>
-            <h1 data-i18n="hero.title">I am Jelena</h1>
+            <span class="hello" data-i18n="hero.hello">Hello,</span>
+            <h1><span data-i18n="hero.iam">I am</span> <span class="grad">Jelena</span></h1>
             <h2 data-i18n="hero.role">Full-Stack Developer • MERN Stack</h2>
             <p data-i18n="hero.text">I design and build websites and web apps, from the database to the interface. Need a new site, a redesign or a feature added to an existing project? I take care of it end to end.</p>
-            <a href="#contact" class="btn" data-i18n="hero.cta">Let's work together</a>
+            <a href="#contact" class="btn">
+                <span data-i18n="hero.cta">Let's work together</span>
+                <i class="bx bx-right-arrow-alt"></i>
+            </a>
         </div>
         <div class="home-img">
-            <img src="images/profilpict.jpg" data-i18n-alt="hero.alt" alt="Portrait of Jelena, Full-Stack Developer" />
+            <div class="dots"></div>
+            <div class="photo-frame">
+                <img src="images/profilpic.jpg" data-i18n-alt="hero.alt" alt="Portrait of Jelena, Full-Stack Developer" />
+            </div>
         </div>
     </section>
 
@@ -78,7 +84,10 @@
         <div class="about-text">
             <p data-i18n="about.p1">I'm a full-stack developer based in France. I enjoy projects where every layer has to work together: a clear interface, a reliable API and a database that holds it all up.</p>
             <p data-i18n="about.p2">I work in French or English, with freelance clients and in teams, and I'm open to full-time roles. Tell me about your project and I'll suggest the simplest way to build it.</p>
-            <a href="#contact" class="btn" data-i18n="about.cta">Start a project</a>
+            <a href="#contact" class="btn">
+                <span data-i18n="about.cta">Start a project</span>
+                <i class="bx bx-right-arrow-alt"></i>
+            </a>
             <div class="social">
                 <a href="https://github.com/Yelle-stack" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                     <i class="bx bxl-github"></i>
@@ -440,7 +449,7 @@
 
     </footer>
 
-    <!-- Scripts (l'ordre est important : i18n.js avant script.js) -->
+    <!-- Scripts (i18n.js doit être chargé avant main.js) -->
     <script src="https://unpkg.com/scrollreveal@4.0.9/dist/scrollreveal.min.js" defer></script>
     <script src="js/i18n.js" defer></script>
     <script src="js/main.js" defer></script>

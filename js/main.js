@@ -33,6 +33,28 @@ window.addEventListener("scroll", () => {
 });
 
 
+// Active nav link (underline the section currently in view)
+
+const spySections = document.querySelectorAll("section[id]");
+const spyLinks = document.querySelectorAll(".navbar a");
+
+function setActiveLink() {
+    let current = "home";
+    spySections.forEach((section) => {
+        if (window.scrollY >= section.offsetTop - 140) {
+            current = section.id;
+        }
+    });
+    spyLinks.forEach((link) => {
+        link.classList.toggle("active", link.getAttribute("href") === "#" + current);
+    });
+}
+
+window.addEventListener("scroll", setActiveLink);
+window.addEventListener("load", setActiveLink);
+setActiveLink();
+
+
 // Current Year
 
 if (year) {
@@ -51,21 +73,13 @@ if (typeof ScrollReveal === "function") {
         cleanup: true // removes inline styles after reveal, so hover effects keep working
     });
 
-    sr.reveal(".home-text", {
-        origin: "left"
-    });
+    sr.reveal(".home-text", { origin: "left" });
 
-    sr.reveal(".home-img", {
-        delay: 400,
-        origin: "right"
-    });
+    sr.reveal(".home-img", { delay: 400, origin: "right" });
 
     sr.reveal(
         ".about-title, .about-text, .heading, .box, .portfolio-box, .tech-box, .stack-category, .contact-form form, .social a",
-        {
-            origin: "bottom",
-            interval: 100
-        }
+        { origin: "bottom", interval: 100 }
     );
 }
 

@@ -12,7 +12,7 @@ const translations = {
         "nav.contact": "Contact",
 
         "hero.hello": "Hello,",
-        "hero.title": "I am Jelena",
+        "hero.iam": "I am",
         "hero.role": "Full-Stack Developer • MERN Stack",
         "hero.text": "I design and build websites and web apps, from the database to the interface. Need a new site, a redesign or a feature added to an existing project? I take care of it end to end.",
         "hero.cta": "Let's work together",
@@ -76,7 +76,7 @@ const translations = {
         "nav.contact": "Contact",
 
         "hero.hello": "Bonjour,",
-        "hero.title": "Je suis Jelena",
+        "hero.iam": "Je suis",
         "hero.role": "Développeuse Full-Stack • Stack MERN",
         "hero.text": "Je conçois et développe des sites web et des applications web, de la base de données à l'interface. Besoin d'un nouveau site, d'une refonte ou d'une fonctionnalité sur un projet existant ? Je m'en occupe de A à Z.",
         "hero.cta": "Travaillons ensemble",
@@ -140,7 +140,7 @@ const translations = {
         "nav.contact": "Contacto",
 
         "hero.hello": "Hola,",
-        "hero.title": "Soy Jelena",
+        "hero.iam": "Soy",
         "hero.role": "Desarrolladora Full-Stack • Stack MERN",
         "hero.text": "Diseño y desarrollo sitios web y aplicaciones web, desde la base de datos hasta la interfaz. ¿Necesitas un sitio nuevo, un rediseño o una función en un proyecto existente? Me encargo de todo, de principio a fin.",
         "hero.cta": "Trabajemos juntos",
@@ -195,7 +195,7 @@ const translations = {
 const SUPPORTED_LANGS = ["en", "fr", "es"];
 let currentLang = "en";
 
-// Retourne la traduction d'une clé (utilisable aussi depuis script.js)
+// Retourne la traduction d'une clé (utilisable aussi depuis main.js)
 function t(key) {
     return (translations[currentLang] && translations[currentLang][key])
         || translations.en[key]

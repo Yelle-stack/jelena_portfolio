@@ -2,7 +2,7 @@
 
 This project is a personal portfolio website designed to showcase my work, skills, and services as a Full-Stack Developer. It highlights modern web development practices with a focus on performance, responsiveness, and clean UI/UX design.
 
-![Jelena portfolio preview](./jelenadev.png)
+![Jelena portfolio preview](./jelenadevelop.png)
 
 ## 📌 Features
 

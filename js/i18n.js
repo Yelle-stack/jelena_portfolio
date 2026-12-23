@@ -39,6 +39,7 @@ const translations = {
 
         "portfolio.title": "Portfolio",
         "portfolio.demo": "Live Demo",
+        "portfolio.code": "Code GitHub", 
         "portfolio.tableup": "Restaurant booking app with a React front end and an Express REST API backed by MongoDB.",
         "portfolio.deepseek": "AI chat app with Clerk sign-in, conversations saved in MongoDB and answers generated through the DeepSeek API.",
         "portfolio.bankapp": "Modern, responsive fintech landing page built with React, Vite and Tailwind CSS.",
@@ -103,6 +104,7 @@ const translations = {
 
         "portfolio.title": "Portfolio",
         "portfolio.demo": "Voir la démo",
+        "portfolio.code": "Code GitHub",
         "portfolio.tableup": "Application de réservation de restaurant avec un front-end React et une API REST Express reliée à MongoDB.",
         "portfolio.deepseek": "Application de chat IA avec connexion Clerk, conversations enregistrées dans MongoDB et réponses générées via l'API DeepSeek.",
         "portfolio.bankapp": "Landing page fintech moderne et responsive, réalisée avec React, Vite et Tailwind CSS.",
@@ -167,6 +169,7 @@ const translations = {
 
         "portfolio.title": "Portafolio",
         "portfolio.demo": "Ver demo",
+        "portfolio.code": "Código GitHub",
         "portfolio.tableup": "Aplicación de reservas de restaurante con front-end en React y una API REST en Express respaldada por MongoDB.",
         "portfolio.deepseek": "Aplicación de chat con IA, inicio de sesión con Clerk, conversaciones guardadas en MongoDB y respuestas generadas mediante la API de DeepSeek.",
         "portfolio.bankapp": "Landing page fintech moderna y adaptable, creada con React, Vite y Tailwind CSS.",

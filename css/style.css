@@ -1486,3 +1486,170 @@ form .send-btn {
         transition-duration: 0.01ms !important;
     }
 }
+
+/* =========================================
+   PORTFOLIO : cartes avec écran de bureau
+   ========================================= */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+    max-width: 1100px;
+    margin: 2rem auto 0;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 2.2rem 1.6rem 2rem;
+
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 26px;
+    box-shadow: var(--shadow-md);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--main-color);
+    box-shadow:
+        0 0 0 1px rgba(var(--accent-rgb), 0.4),
+        0 18px 40px rgba(var(--accent-rgb), 0.25);
+}
+
+/* ----- écran de bureau ----- */
+
+.monitor {
+    width: 100%;
+    max-width: 440px;
+}
+
+.monitor-body {
+    padding: 10px 10px 0;
+    background: #07080f;
+    border: 1px solid #2a2e5a;
+    border-bottom: none;
+    border-radius: 14px 14px 0 0;
+}
+
+.monitor-body img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: top center;
+    border-radius: 4px 4px 0 0;
+    background: #0D0F28;
+    transition: object-position 0.6s ease;
+}
+
+.project-card:hover .monitor-body img {
+    object-position: center 20%;
+}
+
+/* image à afficher en entier (DeepSeek) */
+.monitor-body img.img-contain {
+    object-fit: contain;
+    background: #27272a;
+}
+
+.monitor-chin {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 28px;
+    background: linear-gradient(180deg, #e6e8f1, #b4b8ca);
+    border-radius: 0 0 14px 14px;
+}
+
+.monitor-chin::after {
+    content: "J";
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #5b45e0;
+}
+
+.monitor-stand {
+    width: 24%;
+    height: 44px;
+    margin: 0 auto;
+    background: linear-gradient(90deg, #9ea2b5, #eceef5 50%, #9ea2b5);
+    clip-path: polygon(20% 0, 80% 0, 100% 100%, 0 100%);
+}
+
+.monitor-base {
+    width: 36%;
+    height: 8px;
+    margin: 0 auto;
+    background: linear-gradient(90deg, #9ea2b5, #eceef5 50%, #9ea2b5);
+    border-radius: 0 0 10px 10px;
+}
+
+/* ----- texte et boutons ----- */
+
+.project-card h3 {
+    margin: 1.6rem 0 0.6rem;
+    font-size: 1.6rem;
+    font-weight: 500;
+    color: var(--text-color);
+}
+
+.project-card p {
+    margin-bottom: 1.2rem;
+    max-width: 440px;
+    line-height: 1.7;
+    font-size: 0.95rem;
+    color: var(--light-text);
+}
+
+.project-card .tech-tags {
+    justify-content: center;
+    margin-bottom: 1.6rem;
+}
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.8rem;
+    width: 100%;
+    margin-top: auto;
+}
+
+.project-card .btn-project {
+    justify-content: center;
+    padding: 0.85rem 1.5rem;
+    font-size: 0.95rem;
+}
+
+/* ----- responsive ----- */
+
+@media (max-width: 900px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+        max-width: 560px;
+    }
+}
+
+@media (max-width: 480px) {
+    .project-card {
+        padding: 1.6rem 1rem 1.6rem;
+        border-radius: 22px;
+    }
+
+    .project-card h3 {
+        font-size: 1.35rem;
+    }
+
+    .monitor-body {
+        padding: 7px 7px 0;
+    }
+
+    .monitor-stand {
+        height: 32px;
+    }
+}

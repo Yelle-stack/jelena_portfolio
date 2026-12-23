@@ -78,7 +78,7 @@ if (typeof ScrollReveal === "function") {
     sr.reveal(".home-img", { delay: 400, origin: "right" });
 
     sr.reveal(
-        ".about-title, .about-text, .heading, .box, .portfolio-box, .tech-box, .stack-category, .contact-form form, .social a",
+        ".about-title, .about-text, .heading, .box, .project-card, .tech-box, .stack-category, .contact-form form, .social a",
         { origin: "bottom", interval: 100 }
     );
 }

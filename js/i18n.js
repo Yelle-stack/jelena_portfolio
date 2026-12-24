@@ -1,7 +1,7 @@
 const translations = {
     en: {
-        "meta.title": "Jelena | Full-Stack Developer • MERN Stack",
-        "meta.description": "Jelena, full-stack developer in France. Website redesigns, web apps and APIs with React, Node.js and MongoDB.",
+        "meta.title": "Jelena Zeko | Full-Stack Developer • MERN Stack",
+        "meta.description": "Jelena Zeko, full-stack developer in France. Website redesigns, web apps and APIs with React, Node.js and MongoDB.",
         "lang.label": "Language",
 
         "nav.home": "Home",
@@ -65,8 +65,8 @@ const translations = {
     },
 
     fr: {
-        "meta.title": "Jelena | Développeuse Full-Stack • Stack MERN",
-        "meta.description": "Jelena, développeuse full-stack en France. Refonte de sites, applications web et APIs avec React, Node.js et MongoDB.",
+        "meta.title": "Jelena Zeko | Développeuse Full-Stack • Stack MERN",
+        "meta.description": "Jelena Zeko, développeuse full-stack en France. Refonte de sites, applications web et APIs avec React, Node.js et MongoDB.",
         "lang.label": "Langue",
 
         "nav.home": "Accueil",
@@ -130,8 +130,8 @@ const translations = {
     },
 
     es: {
-        "meta.title": "Jelena | Desarrolladora Full-Stack • Stack MERN",
-        "meta.description": "Jelena, desarrolladora full-stack en Francia. Rediseño de sitios web, aplicaciones web y APIs con React, Node.js y MongoDB.",
+        "meta.title": "Jelena Zeko | Desarrolladora Full-Stack • Stack MERN",
+        "meta.description": "Jelena Zeko, desarrolladora full-stack en Francia. Rediseño de sitios web, aplicaciones web y APIs con React, Node.js y MongoDB.",
         "lang.label": "Idioma",
 
         "nav.home": "Inicio",

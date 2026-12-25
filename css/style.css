@@ -1773,3 +1773,30 @@ form .send-btn {
         justify-content: center;
     }
 }
+
+/* ABOUT : titre au-dessus, image et texte alignés */
+
+.about-heading {
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+}
+
+.about-heading h1 {
+    font-size: 1.9rem;
+}
+
+.about .about-title {
+    justify-content: center;
+}
+
+.about .about-img {
+    margin-top: 0;
+}
+
+@media (min-width: 769px) {
+    .about {
+        row-gap: 2.5rem;
+        column-gap: 4rem;
+        align-items: center;
+    }
+}

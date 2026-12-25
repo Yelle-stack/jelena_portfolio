@@ -1733,3 +1733,8 @@ form .send-btn {
         justify-content: center;
     }
 }
+.about-text .about-actions .social a .bx {
+    padding: 15px;
+    font-size: 27px;
+    border-radius: 14px;
+}

@@ -1653,3 +1653,65 @@ form .send-btn {
         height: 32px;
     }
 }
+
+/* =========================================
+   ABOUT : meilleur alignement
+   ========================================= */
+
+@media (min-width: 769px) {
+    .about {
+        grid-template-columns: minmax(240px, 340px) minmax(0, 1fr);
+        gap: 4rem;
+        align-items: center;
+
+        /* contenu centré, largeur max 1100px */
+        padding-left: max(10%, calc((100% - 1100px) / 2));
+        padding-right: max(10%, calc((100% - 1100px) / 2));
+    }
+
+    .about-img {
+        width: 260px;
+        height: 260px;
+    }
+
+    .about-title h1 {
+        font-size: 1.9rem;
+    }
+
+    .about-text p {
+        font-size: 1.02rem;
+        max-width: 620px;
+    }
+
+    .about-text .btn {
+        margin-top: 0.8rem;
+    }
+
+    .social {
+        margin-top: 1.6rem;
+    }
+}
+
+/* mobile : une seule colonne, tout centré */
+@media (max-width: 768px) {
+    .about {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .about-text {
+        text-align: center;
+    }
+
+    .about-text p {
+        text-align: center;
+    }
+
+    .social {
+        justify-content: center;
+    }
+
+    .social a .bx {
+        margin-right: 0;
+    }
+}

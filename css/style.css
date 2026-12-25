@@ -1738,3 +1738,38 @@ form .send-btn {
     font-size: 27px;
     border-radius: 14px;
 }
+
+/* ABOUT : alignement final bouton + GitHub */
+
+.about-text .about-actions {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 0.8rem;
+}
+
+.about-text .about-actions .btn {
+    margin: 0;
+}
+
+.about-text .about-actions .social {
+    display: flex;
+    align-items: center;
+    margin: 0;
+}
+
+.about-text .about-actions .social a {
+    display: flex;
+}
+
+.about-text .about-actions .social a .bx {
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .about-text .about-actions {
+        justify-content: center;
+    }
+}
